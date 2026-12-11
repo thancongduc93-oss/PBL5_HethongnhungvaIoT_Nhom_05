@@ -7,7 +7,7 @@
 > - **Thân Công Đức** – `22KTMT2` – `106220249`
 > - **Ngô Trung Chinh** – `22KTMT1` – `106220211`
 >
-> **GVHD:** TS.
+> **GVHD:** ThS.Hồ Viết Việt
 
 ---
 
