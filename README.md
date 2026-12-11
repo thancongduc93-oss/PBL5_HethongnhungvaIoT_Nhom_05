@@ -7,7 +7,7 @@
 > - **Thân Công Đức** – `22KTMT2` – `106220249`
 > - **Ngô Trung Chinh** – `22KTMT1` – `106220211`
 >
-> **GVHD:** ThS.Hồ Viết Việt
+> **GVHD:** ThS. Hồ Viết Việt
 
 ---
 
@@ -21,8 +21,8 @@
 - **Điều khiển 8 LED WS2812 (RMT IRAM-Safe):** 3 chế độ (`Beat Sync` có đóng băng thanh VU khi tạm dừng, `Rainbow`, `Chill`), bảo vệ nhất quán trạng thái đèn tắt và chỉnh màu HSV riêng trong chế độ `Chill`.
 - **Kết nối đa phương thức & Giọng nói:**
   - Cấp mạng **BLE NimBLE** (Protocomm Security 1, PoP `abcd1234`), tự giải phóng RAM BTDM sau khi cấp mạng.
-  - **Local Control** qua mDNS (`beatbox.local`) và HTTPS Security 1 cổng `8080`.
-  - **ESP RainMaker Cloud (MQTT + TLS)** đồng bộ hai chiều với ứng dụng Android tùy biến (`app_android/`) và **Google Home / Google Assistant**  với cơ chế ghi hàng loạt có thứ tự ưu tiên).
+  - **Local Control** qua mDNS (`beatbox.local`) và HTTP (Protocomm Security 1) cổng `8080`.
+  - **ESP RainMaker Cloud (MQTT + TLS)** đồng bộ hai chiều với ứng dụng Android tùy biến (`app_android/`) và **Google Home / Google Assistant** với cơ chế ghi hàng loạt có thứ tự ưu tiên.
 - **Quản lý năng lượng, OTA & Giám sát từ xa:**
   - **DFS (10–160 MHz)** + **Tickless Idle** + **Auto Light Sleep** (đạt ~68% thời gian ngủ nông khi ở trạng thái chờ).
   - **Dual-OTA** (`ota_0` / `ota_1`) hỗ trợ tự động hoàn tác **App Rollback 90 giây**.
