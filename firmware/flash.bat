@@ -1,0 +1,4 @@
+@echo off
+powershell -ExecutionPolicy Bypass -File "%~dp0flash.ps1"
+pause
+

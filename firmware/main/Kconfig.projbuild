@@ -1,0 +1,7 @@
+config ESP_COREDUMP_DATA_FORMAT_ELF
+    bool
+    default y if ESP_COREDUMP_ENABLE_TO_FLASH
+    help
+        Compatibility symbol for ESP-IDF v6.x where flash core dumps are always ELF format,
+        allowing espressif/esp_insights CONFIG_ESP_INSIGHTS_COREDUMP_ENABLE to activate.
+

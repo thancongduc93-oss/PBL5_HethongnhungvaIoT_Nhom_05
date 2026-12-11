@@ -1,0 +1,5 @@
+dependencies:
+  espressif/esp_rainmaker: ^1.16.1
+  espressif/rmaker_app_network: ^1.4.5
+  espressif/rmaker_app_insights: ^1.0.0
+

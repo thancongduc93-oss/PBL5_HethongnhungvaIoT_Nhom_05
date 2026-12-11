@@ -1,0 +1,16 @@
+sdk.dir=/path/to/Android/Sdk
+appName=BeatBox Smart Light
+transport=BLE
+security=1
+POP=abcd1234
+deviceNamePrefix=PROV_
+isFilterPrefixEditable=true
+isQRCodeSupported=true
+isScheduleSupported=true
+isSceneSupported=true
+isLocalControlSupported=true
+isNodeGroupingSupported=true
+isNodeSharingSupported=true
+isAutomationSupported=true
+isOtaSupported=true
+isMatterSupported=false
