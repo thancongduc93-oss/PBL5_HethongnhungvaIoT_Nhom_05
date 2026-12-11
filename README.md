@@ -7,7 +7,7 @@
 > - **Thân Công Đức** – `22KTMT2` – `106220249`
 > - **Ngô Trung Chinh** – `22KTMT1` – `106220211`
 >
-> **GVHD:** TS. Nguyễn Văn Hiếu
+> **GVHD:** TS.
 
 ---
 
@@ -22,7 +22,7 @@
 - **Kết nối đa phương thức & Giọng nói:**
   - Cấp mạng **BLE NimBLE** (Protocomm Security 1, PoP `abcd1234`), tự giải phóng RAM BTDM sau khi cấp mạng.
   - **Local Control** qua mDNS (`beatbox.local`) và HTTPS Security 1 cổng `8080`.
-  - **ESP RainMaker Cloud (MQTT + TLS)** đồng bộ hai chiều với ứng dụng Android tùy biến (`app_android/`) và **Google Home / Google Assistant** (hỗ trợ **20 Scenes** với cơ chế ghi hàng loạt có thứ tự ưu tiên).
+  - **ESP RainMaker Cloud (MQTT + TLS)** đồng bộ hai chiều với ứng dụng Android tùy biến (`app_android/`) và **Google Home / Google Assistant**  với cơ chế ghi hàng loạt có thứ tự ưu tiên).
 - **Quản lý năng lượng, OTA & Giám sát từ xa:**
   - **DFS (10–160 MHz)** + **Tickless Idle** + **Auto Light Sleep** (đạt ~68% thời gian ngủ nông khi ở trạng thái chờ).
   - **Dual-OTA** (`ota_0` / `ota_1`) hỗ trợ tự động hoàn tác **App Rollback 90 giây**.
@@ -61,7 +61,7 @@
 | Khối phần cứng | Giao tiếp | Chân GPIO | Ghi chú |
 |---|---|---|---|
 | **MicroSD Card** | SPI2 (10 MHz) | `GPIO4` (SCK), `GPIO5` (MISO), `GPIO6` (MOSI), `GPIO7` (CS) | Hỗ trợ FAT32 tên tệp dài (LFN) |
-| **MAX98357A (I2S Amp)** | I2S Master | `GPIO0` (BCLK), `GPIO1` (LRC), `GPIO3` (DIN) | Kéo loa 4 Ω – 3 W |
+| **MAX98357A (I2S Amp)** | I2S Master | `GPIO0` (BCLK), `GPIO1` (LRC), `GPIO3` (DIN) | Kéo loa 4 Ω – 5 W |
 | **8 LED WS2812** | RMT (800 kHz) | `GPIO8` (DIN) | RMT đặt trong IRAM |
 | **4 Nút nhấn vật lý** | GPIO Input (Pull-up) | `GPIO10` (Play/LED), `GPIO18` (Next/Vol+), `GPIO19` (Prev/Vol-), `GPIO2` (LED Mode/Dim) | Giữ `GPIO18 + GPIO19` ≥ 5 s để xóa gốc (`nvs + fctry`) |
 | **BOOT / UART0** | GPIO / UART0 | `GPIO9` (BOOT), `GPIO21` (TX), `GPIO20` (RX) | Nạp & debug console |
